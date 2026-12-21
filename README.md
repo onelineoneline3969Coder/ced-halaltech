@@ -1,56 +1,60 @@
 <div align="center">
 
-![Incubé par EuriaHub-CED](https://img.shields.io/badge/Incubé_par-EuriaHub--CED-F5F5DC?style=for-the-badge&logo=github&logoColor=333)
-*Un projet de l'écosystème CED HalalTech™ | 🏳️ Charte Éthique & Souveraine*
-
-</div>
 # 🌍 CED HalalTech™ — Écosystème Fintech Islamique Souverain
 
 > **100% Halal | 100% Suisse | AAOIFI Compliant | LPD/RGPD**
 >
-> *"Les actes ne valent que par leurs intentions." (Sahih Al-Bukhari 1)*
+> *« Les actes ne valent que par leurs intentions. » (Sahih Al-Bukhari 1)*
 
-![Compliance](https://img.shields.io/badge/Compliance-AAOIFI%20%7C%20LPD%20%7C%20RGPD-green)
-![Ethics](https://img.shields.io/badge/Ethics-Manifeste%20Validé-orange)
-![Hosting](https://img.shields.io/badge/Hosting-Infomaniak%20(CH)%20🇨🇭-red)
-![Status](https://img.shields.io/badge/Status-Phase%201%20(Suisse)-blue)
+![Compliance](docs/badges/conformite.svg) ![Ethics](docs/badges/ethique.svg) ![Hosting](docs/badges/hebergement.svg) ![Status](docs/badges/statut.svg) ![Licence](docs/badges/licence.svg)
+
+*Incubé par EuriaHub-CED · Un projet de l'écosystème CED HalalTech™ | 🏳️ Charte Éthique & Souveraine*
+
+</div>
 
 La première architecture technologique mondiale conciliant **conformité Charia rigoureuse**, **souveraineté numérique suisse** et **intelligence artificielle éthique**.
 
 ---
 
 ## 🕌 Vision & Fondements
+
+### 🎨 Alignement Charte Couleur Souveraine (10 pôles — source de vérité : [CED-Umm-AL-Mashari](https://github.com/PrettyhowQ/CED-Umm-AL-Mashari))
+
+| Pôle | Couleur | Module CED HalalTech™ | Statut |
+| :--- | :---: | :--- | :--- |
+| 🟦 **Infra** | Bleu Marine #001f3f | Cloud Halal™ (Infomaniak), CED Core Banking | ✅ **Conforme** |
+| 🟩 **Finance** | Vert #2ECC40 | CED Bank™, Al-Aman Takaful™, Zakat | ✅ **Conforme** |
+| 🟧 **Formation** | Orange #FF851B | CED Academy™, Programmes de Mentorat | ✅ **Conforme** |
+| 🟪 **IA / R&D** | Violet #B10DC9 | Super IARP Pro, EuriaHub IA™, Algorithmes de Fiqh | ✅ **Conforme** |
+| 🔷 **Communauté** | Turquoise #39CCCC | Club Empreinte Digitale, Forum, Événements | ✅ **Conforme** |
+| 🟥 **Légal / Suisse** | Rouge #FF4136 | Conformité FINMA, LPD/RGPD, Audit | ✅ **Conforme** |
+| 🟢 **Hébergeur** | Vert Pistache #7DC961 | Infomaniak — déploiement & infra (non visible en UI) | ✅ **Conforme** |
+| 🏳️ **Éthique** | Beige #F5F5DC | Manifeste Éthique, Gouvernance, Maqasid | ✅ **Conforme** |
+| 📺 **Média** | Rouge Média #D32F2F | PrettyhowQ Web TV© | ✅ **Conforme** |
+| 📞 **Téléphonie** | Noir #0D0D0D | VoIP, Standard & Appels | ✅ **Conforme** |
+
+> *« L'harmonie visuelle reflète l'harmonie éthique. »* — Tout le code, la documentation et les interfaces de ce dépôt respectent strictement cette charte.
+
 ---
 
-## 🎨 Alignement Charte EuriaHub-CED
+## 🌟 Preuve de Concept & Impact
 
-Ce projet est incubé selon les standards visuels et éthiques d'**EuriaHub-CED**. Chaque module respecte le code couleur souverain :
+Notre phase bêta a démontré la viabilité du modèle CED HalalTech à l'échelle internationale :
 
-| Pôle | Couleur | Module CED HalalTech™ | Statut d'Alignement |
-| :--- | :---: | :--- | :--- |
-| 🏦 **Infra** | 🟦 **Bleu Marine** | Cloud Halal™ (Infomaniak), CED Core Banking | ✅ **Conforme** |
-| 🤖 **IA & R&D** | 🟪 **Violet** | Super IARP Pro, Algorithmes de Fiqh | ✅ **Conforme** |
-| 🌿 **Écologie** | 🟢 **Vert Pistache** | Green Coding Engine, Optimisation Carbone | ✅ **Conforme** |
-| 🤝 **Incubation** | 🟧 **Orange** | CED Academy™, Programmes de Mentorat | ✅ **Conforme** |
-| 🏳️ **Éthique** | 🏳️ **Beige** | Compliance Charia, Audit FINMA, Gouvernance | ✅ **Conforme** |
+- 🌍 **Portée Globale :** utilisateurs actifs sur plusieurs continents (Europe, Asie, Afrique).
+- ✅ **Validation Technique :** architecture stable maintenue durant la phase de test.
+- 🤝 **Adoption Communautaire :** retours positifs sur l'approche éthique et souveraine.
 
-> *"L'harmonie visuelle reflète l'harmonie éthique."* – Tout le code, la documentation et les interfaces de ce dépôt respectent strictement cette charte.
-## 🌟 Preuve de Concept & Impact Mondial
-
-Notre version bêta a démontré la viabilité du modèle CED HalalTech à l'échelle internationale :
-- 🌍 **Portée Globale :** Utilisateurs actifs sur plusieurs continents (Europe, Asie, Afrique).
-- ✅ **Validation Technique :** Architecture stable maintenue durant la phase de test mondiale.
-- 🤝 **Adoption Communautaire :** Retour positif sur l'approche éthique et souveraine.
-
-*Ces résultats valident la demande du marché pour une alternative souveraine et éthique avant même le lancement officiel de la Série A.*
+*Ces résultats valident la demande du marché pour une alternative souveraine et éthique.*
 
 ### 📜 Engagement Éthique
+
 Notre code est régi par un **Manifeste Éthique Strict** qui interdit le Riba, le Gharar et toute fuite de données hors de Suisse.
-👉 **Lire le Manifeste Complet** : [MANIFESTE_ETHIQUE.md](https://github.com/onelineoneline3969Coder/ced-core/blob/main/MANIFESTE_ETHIQUE.md) *(Si le fichier est dans `ced-core`, sinon voir le fichier `ETHICS.md` dans ce dépôt)*.
+👉 **Lire le Manifeste Complet** : [MANIFESTE_ETHIQUE.md](https://github.com/onelineoneline3969Coder/ced-core/blob/main/MANIFESTE_ETHIQUE.md)
 
 CED HalalTech™ n'est pas seulement une fintech, c'est un écosystème complet fondé sur les **Maqasid ash-Shari'a** (objectifs supérieurs de la loi islamique) et la science des priorités (**Fiqh al-Awlawiyyat**).
 
-Conçu à Genève et hébergé exclusivement sur l'infrastructure souveraine d'**Infomaniak**, notre mission est de protéger les cinq essentiels de la foi par la technologie :
+Conçu à Genève et hébergé exclusivement sur l'infrastructure souveraine d'**Infomaniak**, notre mission est de protéger les cinq essentiels par la technologie :
 
 | Pilier | Objectif Charia | Module Technologique | Statut |
 | :--- | :--- | :--- | :--- |
@@ -64,76 +68,33 @@ Conçu à Genève et hébergé exclusivement sur l'infrastructure souveraine d'*
 
 ## 🏗️ Architecture Stratégique & Centre de Commandement
 
-Notre développement est piloté en temps réel. Pour une vue détaillée de l'avancement, des preuves d'audit et de la gouvernance, veuillez consulter notre **Dépôt Stratégique Officiel** :
+Le développement est piloté en temps réel. Les détails stratégiques (feuille de route, financement, conformité) sont centralisés dans notre **Dépôt Stratégique Officiel** — les informations sensibles y sont accessibles via canal sécurisé (NDA requis) :
 
-👉 **Accéder au Centre de Commandement** : [ced-strategic-roadmap](https://github.com/Club-Empreinte-Digitale-CEDHalalTech/ced-strategic-roadmap)
+👉 **Accéder au Centre de Commandement** : [ced-strategic-command-center](https://github.com/onelineoneline3969Coder/ced-strategic-command-center)
 
-Ce dépôt centralise les 5 piliers stratégiques :
-*   🌍 **Vision Institutionnelle** (Architecture des 4 pôles)
-*   🗺️ **Feuille de Route Mondiale** (Suisse ➔ Golfe ➔ International)
-*   ☁️ **Cloud Souverain** (Infra 100% Suisse, ISO 27001, PRA)
-*   🤖 **IA Éthique** (Super IARP Pro, 27k règles de Fiqh)
-*   💰 **Levée de Fonds Série A** (Stratégie 50M USD & Gouvernance)
-
-La vitrine publique `ced-halaltech` présente la vision globale, tandis que `ced-strategic-roadmap` contient la documentation technique approfondie pour les investisseurs.
+Ce dépôt centralise les 5 chantiers stratégiques : Vision Institutionnelle · Feuille de Route Mondiale · Cloud Souverain · IA Éthique · Structuration du financement.
 
 ---
 
 ## 🗺️ Navigation Rapide dans l'Écosystème
 
-Accédez directement aux dépôts clés de l'infrastructure **CED HalalTech™** selon votre besoin :
-
 | Domaine | Dépôt Principal | Organisation | Statut | Description |
 | :--- | :--- | :--- | :--- | :--- |
-| 🎓 **Formation** | [ced-academy-js-fundamentals](https://github.com/PrettyhowQ/ced-academy-js-fundamentals) | PrettyhowQ | 🟢 **Actif** | Module JS Éthique & Souverain (Cours de base). |
+| 🎓 **Formation** | [ced-academy-js-fundamentals](https://github.com/PrettyhowQ/ced-academy-js-fundamentals) | PrettyhowQ | 🟢 **Actif** | Module JS Éthique & Souverain. |
 | 🔬 **R&D / Lab** | [ced-lab](https://github.com/SwissYakoubiDev/ced-lab) | SwissYakoubiDev | 🟡 **Recherche** | IA Super IARP, Blockchain Zakat, Green Code Engine. |
-| 🛠️ **Prototypes** | [Formation-Dev-Club-Empreinte-Digitale](https://github.com/PrettyhowQ/Formation-Dev-Club-Empreinte-Digitale) | PrettyhowQ | 🟠 **Beta** | Mirror Replit (Full Stack) & Environnements de test. |
-| 🗄️ **Archives** | [Documents-Projets-CEDPro-Learn-Pro](https://github.com/PrettyhowQ/Documents-Projets-CEDPro-Learn-Pro) | PrettyhowQ | 🔒 **Privé** | Spécifications historiques, maquettes & documentation. |
-| 🏦 **Core Banking** | [ced-core](https://github.com/SwissYakoubiDev/ced-core) | SwissYakoubiDev | 🟢 **Prod** | Infrastructure Bancaire Halale (Noyau v2.4.1-AUDITED). |
+| 🛠️ **Prototypes** | [Formation-Dev-Club-Empreinte-Digitale](https://github.com/PrettyhowQ/Formation-Dev-Club-Empreinte-Digitale) | PrettyhowQ | 🟠 **Beta** | Environnements de test Full Stack. |
+| 🏦 **Core Banking** | [ced-core](https://github.com/SwissYakoubiDev/ced-core) | SwissYakoubiDev | 🟢 **Prod** (pause stratégique) | Noyau **v2.5.0-AUDITED**. |
 
-> 💡 **Note Architecturale** : Le cœur technique bancaire (`ced-core`) est hébergé sur l'organisation **SwissYakoubiDev** pour assurer une séparation claire des responsabilités entre la R&D publique et la production financière.
+> 💡 **Note Architecturale** : le cœur technique bancaire (`ced-core`) est hébergé sur l'organisation **SwissYakoubiDev** pour assurer une séparation claire des responsabilités entre la R&D publique et la production financière.
 
-### 📍 Détails des Dépôts Clés
-
-#### 🎓 **CED Academy** (Formation)
+### 🎓 **CED Academy** (Formation)
 *   **Lien** : [ced-academy-js-fundamentals](https://github.com/PrettyhowQ/ced-academy-js-fundamentals)
 *   **Objectif** : Enseigner le JavaScript avec une intention éthique (*Niyyah*), sans dépendance aveugle à l'IA.
-*   **Contenu** : Cours bilingue (FR/EN), exercices pratiques, approche "Voix du Cœur".
-*   **Statut** : Module actif pour les étudiants inscrits.
+*   **Contenu** : Cours bilingue (FR/EN), approche « Voix du Cœur ». **Statut** : Module actif pour les étudiants inscrits.
 
-#### 🔬 **CED HalalTech Lab** (R&D)
+### 🔬 **CED HalalTech Lab** (R&D)
 *   **Lien** : [ced-lab](https://github.com/SwissYakoubiDev/ced-lab)
-*   **Objectif** : Expérimentation de technologies de rupture (IA Éthique, Blockchain Zakat, Green Coding).
-*   **Projets en cours** :
-    *   🤖 **Super IARP Pro** : Assistant IA conforme Charia (75% complété).
-    *   ⛓️ **Blockchain Zakat** : Smart contracts pour la distribution transparente (90% testé).
-    *   🌿 **Green Coding Engine** : Algorithmes d'optimisation carbone.
-
-#### 🗄️ **Archives Documentaires**
-*   **Lien** : [Documents-Projets-CEDPro-Learn-Pro](https://github.com/PrettyhowQ/Documents-Projets-CEDPro-Learn-Pro)
-*   **Accès** : Privé (Sur demande).
-*   **Contenu** : Spécifications fonctionnelles, maquettes HTML/CSS, documents juridiques, exports de projets.
-*   **Usage** : Traçabilité historique et sauvegarde de la propriété intellectuelle.
-
----
-
-## 📍 Suivi Opérationnel (Liens Directs)
-
-### ☁️ [CLOUD] Hébergement Souverain (Issue #1) ✅
-Le socle technique : 100% des données hébergées en Suisse (Genève).
-🔗 **Voir l'Issue #1** : [Hébergement Souverain](https://github.com/onelineoneline3969Coder/ced-halaltech/issues/1)
-
-### 🤖 [IA] Éthique & Super IARP Pro (Issue #2)
-Le cerveau du système : IA souveraine avec filtrage "Charia-First".
-🔗 **Voir l'Issue #2** : [IA Éthique Super IARP Pro](https://github.com/onelineoneline3969Coder/ced-halaltech/issues/2)
-
-### 🗺️ [GLOBAL ROADMAP] Vision 2026-2075 (Issue #3)
-La boussole stratégique : 50 ans de feuille de route.
-🔗 **Voir l'Issue #3** : [Roadmap Mondiale 2026-2075](https://github.com/onelineoneline3969Coder/ced-halaltech/issues/3)
-
-### 🚀 [FUNDING] Roadmap Série A (Issue #4)
-Le plan de déploiement pour lever 50M USD.
-🔗 **Voir l'Issue #4** : [Levée de Fonds Série A](https://github.com/onelineoneline3969Coder/ced-halaltech/issues/4)
+*   **Projets en cours** : 🤖 **Super IARP Pro** (assistant IA conforme Charia) · ⛓️ **Blockchain Zakat** (distribution transparente) · 🌿 **Green Coding Engine** (optimisation carbone).
 
 ---
 
@@ -141,17 +102,18 @@ Le plan de déploiement pour lever 50M USD.
 
 La sécurité n'est pas une option, c'est une obligation religieuse (**Amânah**).
 
-*   **Hébergement 100% Suisse** : Datacenters Infomaniak (Genève, Tier III/IV).
+*   **Hébergement 100% Suisse** : Datacenters Infomaniak (Genève).
 *   **Conformité Légale** : Respect strict de la nLPD (Suisse) et du RGPD (UE).
 *   **Écologie** : Hébergement alimenté par des énergies renouvelables locales.
 *   **Indépendance** : Priorité à l'IA suisse/européenne, avec fallback sécurisé.
 
-### 🗺️ Roadmap 2025-2075
-*   **2025-2026** : Lancement officiel & Architecture Souveraine (✅ Cloud Migré).
-*   **2026-2027** : Levée Série A (50M USD) & Certification AAOIFI.
-*   **2030** : 10 millions d'utilisateurs musulmans (Expansion UE).
-*   **2040** : Devenir la banque islamique digitale #1 mondiale (Expansion Golfe).
-*   **2075** : Héritage technologique pérenne pour la Oumma.
+### 🗺️ Roadmap
+
+*   **2025–2026** : Lancement officiel & Architecture Souveraine (✅ Cloud migré).
+*   **2026–2027** : Structuration du financement & Certification AAOIFI.
+*   **Au-delà** : Expansion européenne puis internationale, incha Allah.
+
+*Les jalons détaillés et les objectifs chiffrés sont documentés dans le [Centre de Commandement](https://github.com/onelineoneline3969Coder/ced-strategic-command-center) (accès NDA).*
 
 ---
 
@@ -168,15 +130,15 @@ La sécurité n'est pas une option, c'est une obligation religieuse (**Amânah**
 
 ---
 
-> *"Ô vous qui croyez! Prenez vos précautions." (Sourate 4:71)*
-> *"Allah vous ordonne de rendre les dépôts à leurs ayants droit." (Sourate 4:58)*
+> *« Ô vous qui croyez ! Prenez vos précautions. » (Sourate 4:71)*
+> *« Allah vous ordonne de rendre les dépôts à leurs ayants droit. » (Sourate 4:58)*
 
-© 2026 CED HalalTech™. Tous droits réservés. Développé avec sincérité (Ikhlas) pour la satisfaction d'Allah.
+© 2025–2027 CED HalalTech™. Tous droits réservés. Développé avec sincérité (Ikhlas) pour la satisfaction d'Allah.
 
 ---
 
 ### 📂 Politique de Contribution
-Pour toute demande de contribution, veuillez consulter notre [Politique de Contribution](https://github.com/onelineoneline3969Coder/ced-halaltech/blob/main/CONTRIBUTING.md) et notre [Politique de Sécurité](https://github.com/onelineoneline3969Coder/ced-halaltech/blob/main/SECURITY.md).
+Toute demande de contribution est soumise à autorisation (formulaire + NDA + triple validation). Voir [CONTRIBUTING.md](https://github.com/onelineoneline3969Coder/ced-halaltech/blob/main/CONTRIBUTING.md) et [SECURITY.md](https://github.com/onelineoneline3969Coder/ced-halaltech/blob/main/SECURITY.md).
 
 ### 🔒 Licence
 Ce projet est soumis à une **Licence Propriétaire**. Voir [LICENSE](https://github.com/onelineoneline3969Coder/ced-halaltech/blob/main/LICENSE) pour les détails.
